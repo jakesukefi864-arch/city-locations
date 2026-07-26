@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h2{text-align: center;}
+.container{
+    display: flex;
+    height: 100vh;
+}
+.form-panel{
+    width: 30%;
+    background: navy;
+    padding: 2rem;
+}
+input, button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+button{
+    cursor: pointer;
+    background-color: #4285f4;
+    color: #fff;
+    transition: all 1s ease-in-out;
+}
+button:hover{
+    background-color: #10479f;
+}
+
+.map-panel{
+    width: 70%;
+}
+h2{
+    background-color: navy;
+    color: #fff; 
+    padding: .8rem;
+}
+#map{height: 100%; width: 100%;}
